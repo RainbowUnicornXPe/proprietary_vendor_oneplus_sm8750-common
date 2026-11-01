@@ -10177,43 +10177,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libquasar",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/soundfx/libquasar.so",
-            ],
-            shared_libs: [
-                "android.hardware.audio.effect-V2-ndk",
-                "android.hardware.common-V2-ndk",
-                "android.media.audio.common.types-V3-ndk",
-                "android.hardware.common.fmq-V1-ndk",
-                "libbase",
-                "libbinder_ndk",
-                "libcutils",
-                "libfmq",
-                "libutils",
-                "libaudioutils",
-                "liblog",
-                "libtinyxml2-v34",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "soundfx",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "vendor.qti.diaghal-V1-ndk_vendor",
     stem: "vendor.qti.diaghal-V1-ndk",
     owner: "oneplus",
@@ -12784,38 +12747,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libPanelChaplin",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/odm/lib64/libPanelChaplin.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libcutils",
-                "libutils",
-                "libbinder",
-                "libutilscallstack",
-                "libbinder_ndk",
-                "libqservice",
-                "vendor.oplus.hardware.display.MixLut3D-V2-ndk",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    device_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libQnnCpu",
     owner: "oneplus",
     strip: {
@@ -14207,24 +14138,6 @@ prebuilt_etc_xml {
     name: "manifest_oplus_face.xml",
     owner: "oneplus",
     src: "proprietary/odm/etc/vintf/manifest/manifest_oplus_face.xml",
-    filename_from_src: true,
-    sub_dir: "vintf/manifest",
-    device_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "manifest_touch_aidl.xml",
-    owner: "oneplus",
-    src: "proprietary/odm/etc/vintf/manifest/manifest_touch_aidl.xml",
-    filename_from_src: true,
-    sub_dir: "vintf/manifest",
-    device_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "vintf_manifext_aidl_panelchaplin.xml",
-    owner: "oneplus",
-    src: "proprietary/odm/etc/vintf/manifest/vintf_manifext_aidl_panelchaplin.xml",
     filename_from_src: true,
     sub_dir: "vintf/manifest",
     device_specific: true,
@@ -16331,42 +16244,6 @@ cc_prebuilt_binary {
                 "libbinder_ndk",
                 "libutils",
                 "libhardware",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "hw",
-    device_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "vendor-oplus-hardware-touch-V2-service",
-    owner: "oneplus",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/odm/bin/hw/vendor-oplus-hardware-touch-V2-service",
-            ],
-            shared_libs: [
-                "libolc_vnd",
-                "android.frameworks.stats-V1-ndk",
-                "vendor.oplus.hardware.touch-V2-ndk",
-                "libbase",
-                "libcutils",
-                "liblog",
-                "libbinder_ndk",
-                "libutils",
-                "libhardware",
-                "libbinder",
-                "libtinyxml2-v34",
                 "libc++",
                 "libc",
                 "libm",
@@ -24205,24 +24082,6 @@ prebuilt_etc_xml {
     device_specific: true,
 }
 
-prebuilt_etc_xml {
-    name: "secure_element-service.xml",
-    owner: "oneplus",
-    src: "proprietary/odm/etc/vintf/manifest/secure_element-service.xml",
-    filename_from_src: true,
-    sub_dir: "vintf/manifest",
-    device_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "secure_element_omapi_service.xml",
-    owner: "oneplus",
-    src: "proprietary/odm/etc/vintf/manifest/secure_element_omapi_service.xml",
-    filename_from_src: true,
-    sub_dir: "vintf/manifest",
-    device_specific: true,
-}
-
 cc_prebuilt_binary {
     name: "adpl",
     owner: "oneplus",
@@ -25298,41 +25157,6 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "android.hardware.secure_element-service.qti",
-    owner: "oneplus",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/odm/bin/hw/android.hardware.secure_element-service.qti",
-            ],
-            shared_libs: [
-                "libQSEEComAPI",
-                "libEseUtils",
-                "libGPQeSE",
-                "libbase",
-                "liblog",
-                "libutils",
-                "libbinder_ndk",
-                "android.hardware.secure_element-V1-ndk",
-                "android.hardware.nfc-V1-ndk",
-                "libsecurity_event_olc_vnd",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "hw",
-    device_specific: true,
-}
-
-cc_prebuilt_binary {
     name: "mdm_feature",
     owner: "oneplus",
     target: {
@@ -25535,32 +25359,4 @@ install_symlink {
     system_ext_specific: true,
     installed_location: "priv-app/ims/lib/arm64/libimsmedia_jni.so",
     symlink_target: "/system_ext/lib64/libimsmedia_jni.so",
-}
-
-install_symlink {
-    name: "vendor_etc_hal_uuid_map_7_xml",
-    soc_specific: true,
-    installed_location: "etc/hal_uuid_map_7.xml",
-    symlink_target: "/vendor/etc/hal_uuid_map_config.xml",
-}
-
-install_symlink {
-    name: "vendor_etc_hal_uuid_map_23_xml",
-    soc_specific: true,
-    installed_location: "etc/hal_uuid_map_23.xml",
-    symlink_target: "/vendor/etc/hal_uuid_map_config.xml",
-}
-
-install_symlink {
-    name: "vendor_etc_hal_uuid_map_29_xml",
-    soc_specific: true,
-    installed_location: "etc/hal_uuid_map_29.xml",
-    symlink_target: "/vendor/etc/hal_uuid_map_config.xml",
-}
-
-install_symlink {
-    name: "vendor_etc_hal_uuid_map_31_xml",
-    soc_specific: true,
-    installed_location: "etc/hal_uuid_map_31.xml",
-    symlink_target: "/vendor/etc/hal_uuid_map_config.xml",
 }
